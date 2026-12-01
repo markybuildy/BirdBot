@@ -9,8 +9,6 @@ import pickle, os
 
 import csv, urllib.request, zipfile, io
 
-from unicodedata import bidirectional
-
 # Discord stuff.
 
 load_dotenv()
@@ -666,7 +664,6 @@ async def print(ctx):
                 temp += (birdcount_users[temp_str].print_results(bird_users_sort[temp_str]))
                 temp += ('\n' + '\n' + f"**All in a day's work for {segments[1]}.** 😎")
                 temp_user = ctx.guild.get_member(int(str(segments[1])[2:-1]))
-                await ctx.reply(f'{temp_user} is {temp_str}!')
                 embed = discord.Embed(title=f"Current checklist for {temp_user.display_name}:", description=temp, colour=discord.Colour.green())
                 embed.set_footer(text=f"Species seen: {len(birdcount_users[temp_str].birds)}")
                 await ctx.reply(embed=embed)
