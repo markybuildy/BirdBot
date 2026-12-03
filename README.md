@@ -9,6 +9,12 @@ BirdBot is my first attempt at making a Discord bot, retroactive to 2025-07-18. 
 
 In Discord, view list of commands with the `.help` command.
 
+### Adding BirdBot to server
+
+Click [here](https://discord.com/oauth2/authorize?client_id=1395785953335054428&permissions=414464698432&integration_type=0&scope=bot) to invite BirdBot to your server!
+
+BirdBot runs locally on my PC and may go offline without warning. If you want to run your own BirdBot instance, refer to [**Bot Setup**](https://github.com/markybuildy/BirdBot#bot-setup-windows) below.
+
 ### Importing a Checklist to eBird
 1. Download exported checklist file.
 2. Go to the [eBird import page](https://ebird.org/import/upload.form?theme=ebird).
